@@ -21,6 +21,11 @@ _Última actualización: 2026-07-13_
 5. Política de privacidad: https://marti200811.github.io/SynapseAR/privacy.html ✓ (ya hosteada)
 6. Mergear PR de backup rules cuando esté aprobado
 
+## v23 (1.5.1), 2026-11-27
+- Nombre en pantalla: "Orientar Antena" (es/pt) y "Antenna Aim" (en), igual que la ficha de Play y la compra Pro.
+- Satélites gratis nuevos: "Intelsat 31 (DirecTV Sur)" en 95°O y "SKY México 1" en 78,8°O. Amazonas 3 y 5 dicen "Claro TV".
+- JDK que anda: `C:\Program Files\Android\Android Studio\jbr` (la ruta "Android Studio1" ya no existe).
+
 ## Decisiones arquitecturales clave
 - OrientationManager: NO modificar (alpha=0.20, dual-matrix, 30Hz) — cualquier cambio rompe la brújula
 - CompassView: diseño "aro rotante + aguja fija" (aro rota con azimut, aguja siempre apunta arriba)

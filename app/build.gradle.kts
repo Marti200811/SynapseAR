@@ -31,8 +31,8 @@ android {
         applicationId = "com.quantixlabs.synapsear"
         minSdk = 26
         targetSdk = 36
-        versionCode = 22
-        versionName = "1.5.0"
+        versionCode = 23
+        versionName = "1.5.1"
     }
 
     signingConfigs {

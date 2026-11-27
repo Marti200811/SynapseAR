@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- General -->
-    <string name="app_name">Antena AR</string>
+    <string name="app_name">Orientar Antena</string>
     <string name="no_value">--</string>
     <string name="no_angle">--°</string>
 
@@ -60,8 +60,8 @@
     <string name="feet_short">ft</string>
 
     <!-- Upgrade / Pro -->
-    <!-- Tiene que coincidir con app_name: en pt la app también es "Antena AR" -->
-    <string name="upgrade_title">Antena AR Pro</string>
+    <!-- Tiene que coincidir con app_name: en pt la app también es "Orientar Antena" -->
+    <string name="upgrade_title">Orientar Antena Pro</string>
     <string name="upgrade_subtitle">Desbloqueie todos os recursos profissionais</string>
     <string name="upgrade_feature_satellites">📡  Base completa de satélites (~35)</string>
     <string name="upgrade_feature_wifi">📶  Scanner WiFi em tempo real</string>
@@ -78,9 +78,9 @@
     <string name="rewarded_failed">Não foi possível carregar o anúncio. Tente novamente em instantes.</string>
     <string name="pro_purchase_unavailable">A compra não está disponível no momento. Verifique sua conexão e tente novamente mais tarde.</string>
     <string name="pro_purchase_failed">Não foi possível concluir a compra. Tente novamente.</string>
-    <string name="pro_already_owned">Você já tem o Antena AR Pro. Restaurando sua compra…</string>
+    <string name="pro_already_owned">Você já tem o Orientar Antena Pro. Restaurando sua compra…</string>
     <string name="pro_purchase_pending">Seu pagamento está pendente. O Pro será ativado quando o Google Play confirmar.</string>
-    <string name="pro_restored">Compra restaurada: o Antena AR Pro está ativo.</string>
+    <string name="pro_restored">Compra restaurada: o Orientar Antena Pro está ativo.</string>
     <string name="pro_restore_none">Não encontramos uma compra do Pro nesta conta do Google.</string>
     <string name="pro_restore_failed">Não foi possível consultar suas compras no Google Play. Verifique sua conexão e tente novamente.</string>
 

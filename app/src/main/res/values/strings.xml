@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- General -->
-    <string name="app_name">Antena AR</string>
+    <string name="app_name">Orientar Antena</string>
     <string name="no_value">--</string>
     <string name="no_angle">--°</string>
 
@@ -60,8 +60,8 @@
     <string name="feet_short">ft</string>
 
     <!-- Upgrade / Pro -->
-    <!-- Tiene que coincidir con app_name: la app se renombró a "Antena AR" en la v14 -->
-    <string name="upgrade_title">Antena AR Pro</string>
+    <!-- Tiene que coincidir con app_name: la app se renombró a "Orientar Antena" en la v14 -->
+    <string name="upgrade_title">Orientar Antena Pro</string>
     <string name="upgrade_subtitle">Desbloqueá todas las funciones profesionales</string>
     <string name="upgrade_feature_satellites">📡  Base completa de satélites (~35)</string>
     <string name="upgrade_feature_wifi">📶  Escáner WiFi en tiempo real</string>
@@ -78,9 +78,9 @@
     <string name="rewarded_failed">No se pudo cargar el anuncio. Probá de nuevo en un momento.</string>
     <string name="pro_purchase_unavailable">La compra no está disponible en este momento. Verificá tu conexión e intentá de nuevo más tarde.</string>
     <string name="pro_purchase_failed">No se pudo completar la compra. Probá de nuevo.</string>
-    <string name="pro_already_owned">Ya tenés Antena AR Pro. Restaurando tu compra…</string>
+    <string name="pro_already_owned">Ya tenés Orientar Antena Pro. Restaurando tu compra…</string>
     <string name="pro_purchase_pending">Tu pago está pendiente. Pro se activa cuando Google Play lo confirme.</string>
-    <string name="pro_restored">Compra restaurada: ya tenés Antena AR Pro.</string>
+    <string name="pro_restored">Compra restaurada: ya tenés Orientar Antena Pro.</string>
     <string name="pro_restore_none">No encontramos una compra de Pro en esta cuenta de Google.</string>
     <string name="pro_restore_failed">No pudimos consultar tus compras en Google Play. Verificá tu conexión e intentá de nuevo.</string>
 

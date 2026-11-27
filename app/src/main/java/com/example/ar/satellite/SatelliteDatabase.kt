@@ -13,6 +13,8 @@ object SatelliteDatabase {
         "Intelsat 21",         // Latinoamérica — muy popular Argentina/Brasil
         "Intelsat 34",         // Latinoamérica — TV HD / Internet
         "Amazonas 3",          // América Latina — TV / Internet
+        "Intelsat 31 (DirecTV Sur)", // DirecTV en Argentina, Uruguay y el sur
+        "SKY México 1",        // SKY en México
         "Star One C2",         // Brasil / Sudamérica
         // Europa / España
         "Astra 1 (19.2°E)",    // Europa — plataforma principal DTH
@@ -29,8 +31,10 @@ object SatelliteDatabase {
         // ── LATINOAMÉRICA ────────────────────────────────────────────
         Satellite("Hispasat 30W-6",     -30.0, "América Latina / España", "TV / Banda ancha"),
         Satellite("Hispasat 30W-5",     -30.0, "América Latina / España", "TV / Datos"),
-        Satellite("Amazonas 3",         -61.0, "América Latina",          "TV / Internet"),
-        Satellite("Amazonas 5",         -61.0, "América Latina",          "Internet"),
+        Satellite("Amazonas 3",         -61.0, "América Latina",          "Claro TV / Internet"),
+        Satellite("Amazonas 5",         -61.0, "América Latina",          "Claro TV / Internet"),
+        Satellite("Intelsat 31 (DirecTV Sur)", -95.0, "Sudamérica",      "DirecTV"),
+        Satellite("SKY México 1",       -78.8, "México / Centroamérica",  "SKY México"),
         Satellite("Intelsat 11",        -43.0, "América Latina",          "TV / Datos"),
         Satellite("Intelsat 21",        -58.0, "América Latina",          "TV / Internet"),
         Satellite("Intelsat 34",        -55.5, "América Latina",          "TV HD / Internet"),

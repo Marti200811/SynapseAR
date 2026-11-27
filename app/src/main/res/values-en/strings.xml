@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- General -->
-    <string name="app_name">Antenna AR</string>
+    <string name="app_name">Antenna Aim</string>
     <string name="no_value">--</string>
     <string name="no_angle">--°</string>
 
@@ -60,8 +60,8 @@
     <string name="feet_short">ft</string>
 
     <!-- Upgrade / Pro -->
-    <!-- Debe coincidir con app_name: en inglés la app es "Antenna AR", con doble N -->
-    <string name="upgrade_title">Antenna AR Pro</string>
+    <!-- Debe coincidir con app_name: en inglés la app es "Antenna Aim", con doble N -->
+    <string name="upgrade_title">Antenna Aim Pro</string>
     <string name="upgrade_subtitle">Unlock all professional features</string>
     <string name="upgrade_feature_satellites">📡  Full satellite database (~35)</string>
     <string name="upgrade_feature_wifi">📶  Real-time WiFi scanner</string>
@@ -78,9 +78,9 @@
     <string name="rewarded_failed">Couldn\'t load the ad. Try again in a moment.</string>
     <string name="pro_purchase_unavailable">Purchase is not available right now. Check your connection and try again later.</string>
     <string name="pro_purchase_failed">The purchase couldn\'t be completed. Please try again.</string>
-    <string name="pro_already_owned">You already own Antenna AR Pro. Restoring your purchase…</string>
+    <string name="pro_already_owned">You already own Antenna Aim Pro. Restoring your purchase…</string>
     <string name="pro_purchase_pending">Your payment is pending. Pro unlocks once Google Play confirms it.</string>
-    <string name="pro_restored">Purchase restored: Antenna AR Pro is unlocked.</string>
+    <string name="pro_restored">Purchase restored: Antenna Aim Pro is unlocked.</string>
     <string name="pro_restore_none">We couldn\'t find a Pro purchase on this Google account.</string>
     <string name="pro_restore_failed">We couldn\'t check your Google Play purchases. Check your connection and try again.</string>
 
