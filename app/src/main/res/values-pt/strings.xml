@@ -158,4 +158,32 @@
     <string name="consulta_share_tip_calibration">Calibre a bússola: mova o celular descrevendo um 8 no ar por 5 a 10 segundos.</string>
     <string name="consulta_share_tip_metal">Meça a 2-3 metros da antena, NÃO encostado no mastro: o metal desvia a bússola do celular.</string>
     <string name="consulta_share_tip_elevation">A elevação é a inclinação do prato para cima.</string>
+    <!-- Calculadora de enlace: zona de Fresnel (v24) -->
+    <string name="link_cta">📶 Zona de Fresnel do enlace</string>
+    <string name="link_title">Zona de Fresnel do enlace</string>
+    <string name="link_distance">Distância (km)</string>
+    <string name="link_freq">Frequência (GHz)</string>
+    <string name="link_ant_a">Antena aqui (m acima do solo)</string>
+    <string name="link_ant_b">Antena no alvo (m acima do solo)</string>
+    <string name="link_ground_a">Cota do solo aqui (m)</string>
+    <string name="link_ground_b">Cota do solo no alvo (m)</string>
+    <string name="link_clutter">Árvores ou casas no caminho (m)</string>
+    <string name="link_obs_dist">Obstáculo: distância daqui (km)</string>
+    <string name="link_obs_top">Obstáculo: cota do topo (m)</string>
+    <string name="link_k_label">Fator k</string>
+    <string name="link_k_normal">4/3 (atmosfera normal)</string>
+    <string name="link_k_one">1 (sem refração)</string>
+    <string name="link_k_worst">2/3 (pior caso)</string>
+    <string name="link_res_f1">Zona de Fresnel no meio: %1$s m (60%%: %2$s m)</string>
+    <string name="link_res_bulge">Curvatura da Terra no meio: %1$s m</string>
+    <string name="link_res_clear">Folga no pior ponto: %1$d%% da zona, a %2$s km daqui</string>
+    <string name="link_verdict_clear">✅ Livre: a zona de Fresnel está desobstruída.</string>
+    <string name="link_verdict_ok">🟢 Aceitável: mais de 60 por cento livre.</string>
+    <string name="link_verdict_diff">🟡 Perde sinal por difração: menos de 60 por cento livre.</string>
+    <string name="link_verdict_blocked">🔴 Obstruído: há algo sobre a linha de visada.</string>
+    <string name="link_raise">Para chegar a 60%%, suba as duas antenas %1$s m.</string>
+    <string name="link_fspl">Perda no espaço livre: %1$s dB</string>
+    <string name="link_tilt">Inclinação: aqui %1$s°, no alvo %2$s°</string>
+    <string name="link_incomplete">Preencha distância, frequência e alturas.</string>
+    <string name="link_note">Sem perfil de terreno: o solo é considerado reto entre as duas cotas. Se houver um morro ou prédio no meio, informe como obstáculo.</string>
 </resources>

@@ -38,6 +38,7 @@ import com.example.ar.SharedViewModel
 import com.example.ar.TargetPoint
 import com.example.ar.consulta.ConsultaEntrada
 import com.example.ar.consulta.RemoteSheet
+import com.example.ar.link.LinkCalcDialog
 import com.example.ar.util.GeoUtils
 import com.google.android.gms.location.FusedLocationProviderClient
 import com.google.android.gms.location.LocationCallback
@@ -78,6 +79,8 @@ class MapFragment : Fragment(), OnMapReadyCallback, OrientationManager.Listener 
     private lateinit var etSearch: EditText
     private lateinit var btnSearch: ImageButton
     private lateinit var btnConsulta: Button
+    private lateinit var btnLinkCalc: Button
+    private var lastDistanceM: Double? = null
 
     // Estado de ubicación y apuntamiento
     private var userLatLng: LatLng? = null
@@ -152,6 +155,18 @@ class MapFragment : Fragment(), OnMapReadyCallback, OrientationManager.Listener 
         // ESTE mapa (ver ConsultaEntrada.isButtonVisible). Se reevalúa con cualquiera de
         // los dos, porque la Brújula puede cambiar `target` por una torre o un waypoint.
         sharedViewModel.target.observe(viewLifecycleOwner) { refreshConsultaButton() }
+        btnLinkCalc = view.findViewById(R.id.btnLinkCalc)
+        sharedViewModel.target.observe(viewLifecycleOwner) { t ->
+            btnLinkCalc.visibility = if (t != null) View.VISIBLE else View.GONE
+            val u = userLatLng
+            lastDistanceM = if (t != null && u != null)
+                GeoUtils.distanceMeters(u.latitude, u.longitude, t.lat, t.lon) else null
+        }
+        btnLinkCalc.setOnClickListener {
+            if (parentFragmentManager.findFragmentByTag("link_calc") == null) {
+                LinkCalcDialog.newInstance(lastDistanceM).show(parentFragmentManager, "link_calc")
+            }
+        }
         sharedViewModel.consultaObserver.observe(viewLifecycleOwner) { refreshConsultaButton() }
         btnConsulta.setOnClickListener {
             val obs = sharedViewModel.consultaObserver.value ?: return@setOnClickListener
@@ -220,6 +235,7 @@ class MapFragment : Fragment(), OnMapReadyCallback, OrientationManager.Listener 
             location.latitude, location.longitude, target.lat, target.lon
         )
         mapTargetBearing = bearing
+        lastDistanceM = distance
         tvBearing.text  = "${bearing.toInt()}°"
         tvDistance.text = GeoUtils.formatDistance(distance, requireContext())
 

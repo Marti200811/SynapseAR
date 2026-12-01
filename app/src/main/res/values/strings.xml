@@ -158,4 +158,32 @@
     <string name="consulta_share_tip_calibration">Calibrá la brújula: mové el teléfono describiendo un 8 en el aire durante 5-10 segundos.</string>
     <string name="consulta_share_tip_metal">Medí parado a 2-3 metros de la antena, NO apoyado en el caño: el metal desvía la brújula del celular.</string>
     <string name="consulta_share_tip_elevation">La elevación es la inclinación del plato hacia arriba.</string>
+    <!-- Calculadora de enlace: zona de Fresnel (v24) -->
+    <string name="link_cta">📶 Zona de Fresnel del enlace</string>
+    <string name="link_title">Zona de Fresnel del enlace</string>
+    <string name="link_distance">Distancia (km)</string>
+    <string name="link_freq">Frecuencia (GHz)</string>
+    <string name="link_ant_a">Antena acá (m sobre el suelo)</string>
+    <string name="link_ant_b">Antena en el objetivo (m sobre el suelo)</string>
+    <string name="link_ground_a">Cota del suelo acá (m)</string>
+    <string name="link_ground_b">Cota del suelo en el objetivo (m)</string>
+    <string name="link_clutter">Árboles o casas en el camino (m)</string>
+    <string name="link_obs_dist">Obstáculo: distancia desde acá (km)</string>
+    <string name="link_obs_top">Obstáculo: cota del tope (m)</string>
+    <string name="link_k_label">Factor k</string>
+    <string name="link_k_normal">4/3 (atmósfera normal)</string>
+    <string name="link_k_one">1 (sin refracción)</string>
+    <string name="link_k_worst">2/3 (peor caso)</string>
+    <string name="link_res_f1">Zona de Fresnel en el medio: %1$s m (el 60%%: %2$s m)</string>
+    <string name="link_res_bulge">Curvatura de la Tierra en el medio: %1$s m</string>
+    <string name="link_res_clear">Despeje en el peor punto: %1$d%% de la zona, a %2$s km de acá</string>
+    <string name="link_verdict_clear">✅ Limpio: la zona de Fresnel está despejada.</string>
+    <string name="link_verdict_ok">🟢 Aceptable: más del 60 por ciento despejado.</string>
+    <string name="link_verdict_diff">🟡 Pierde señal por difracción: menos del 60 por ciento despejado.</string>
+    <string name="link_verdict_blocked">🔴 Obstruido: hay algo sobre la línea de vista.</string>
+    <string name="link_raise">Para llegar al 60%%, subí las dos antenas %1$s m.</string>
+    <string name="link_fspl">Pérdida en espacio libre: %1$s dB</string>
+    <string name="link_tilt">Inclinación: acá %1$s°, en el objetivo %2$s°</string>
+    <string name="link_incomplete">Completá distancia, frecuencia y alturas.</string>
+    <string name="link_note">Sin perfil de terreno: el suelo se toma recto entre las dos cotas. Si hay un cerro o un edificio en el medio, cargalo como obstáculo.</string>
 </resources>

@@ -26,6 +26,11 @@ _Última actualización: 2026-07-13_
 - Satélites gratis nuevos: "Intelsat 31 (DirecTV Sur)" en 95°O y "SKY México 1" en 78,8°O. Amazonas 3 y 5 dicen "Claro TV".
 - JDK que anda: `C:\Program Files\Android\Android Studio\jbr` (la ruta "Android Studio1" ya no existe).
 
+## v24 (1.6.0), 2026-12-01
+- Calculadora de enlace (zona de Fresnel) en el panel del Mapa, botón "📶 Zona de Fresnel del enlace", visible con objetivo. Código en `link/LinkCalc.kt` (cálculo puro, con tests) y `link/LinkCalcDialog.kt`.
+- Calcula F1, curvatura con factor k, despeje en el peor punto, cuánto subir las antenas para el 60%, pérdida en espacio libre y tilt. Sin perfil de terreno (no hay DEM offline): suelo recto entre cotas + altura de árboles + obstáculo puntual opcional.
+- Pedido de Jeremías Palazzesi (consultor MikroTik, Rosario), que respondió al mailing.
+
 ## Decisiones arquitecturales clave
 - OrientationManager: NO modificar (alpha=0.20, dual-matrix, 30Hz) — cualquier cambio rompe la brújula
 - CompassView: diseño "aro rotante + aguja fija" (aro rota con azimut, aguja siempre apunta arriba)

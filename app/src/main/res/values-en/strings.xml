@@ -158,4 +158,32 @@
     <string name="consulta_share_tip_calibration">Calibrate the compass: move the phone in a figure-8 pattern in the air for 5–10 seconds.</string>
     <string name="consulta_share_tip_metal">Stand 2-3 meters away from the antenna, NOT against the mast: metal throws the phone compass off.</string>
     <string name="consulta_share_tip_elevation">Elevation is how far the dish tilts upward.</string>
+    <!-- Calculadora de enlace: zona de Fresnel (v24) -->
+    <string name="link_cta">📶 Link Fresnel zone</string>
+    <string name="link_title">Link Fresnel zone</string>
+    <string name="link_distance">Distance (km)</string>
+    <string name="link_freq">Frequency (GHz)</string>
+    <string name="link_ant_a">Antenna here (m above ground)</string>
+    <string name="link_ant_b">Antenna at target (m above ground)</string>
+    <string name="link_ground_a">Ground elevation here (m)</string>
+    <string name="link_ground_b">Ground elevation at target (m)</string>
+    <string name="link_clutter">Trees or buildings along the path (m)</string>
+    <string name="link_obs_dist">Obstacle: distance from here (km)</string>
+    <string name="link_obs_top">Obstacle: top elevation (m)</string>
+    <string name="link_k_label">k factor</string>
+    <string name="link_k_normal">4/3 (standard atmosphere)</string>
+    <string name="link_k_one">1 (no refraction)</string>
+    <string name="link_k_worst">2/3 (worst case)</string>
+    <string name="link_res_f1">Fresnel zone at midpoint: %1$s m (60%%: %2$s m)</string>
+    <string name="link_res_bulge">Earth curvature at midpoint: %1$s m</string>
+    <string name="link_res_clear">Clearance at worst point: %1$d%% of the zone, %2$s km from here</string>
+    <string name="link_verdict_clear">✅ Clear: the Fresnel zone is unobstructed.</string>
+    <string name="link_verdict_ok">🟢 Acceptable: more than 60 percent clear.</string>
+    <string name="link_verdict_diff">🟡 Diffraction loss: less than 60 percent clear.</string>
+    <string name="link_verdict_blocked">🔴 Blocked: something is above the line of sight.</string>
+    <string name="link_raise">To reach 60%%, raise both antennas %1$s m.</string>
+    <string name="link_fspl">Free-space path loss: %1$s dB</string>
+    <string name="link_tilt">Tilt: here %1$s°, at target %2$s°</string>
+    <string name="link_incomplete">Fill in distance, frequency and heights.</string>
+    <string name="link_note">No terrain profile: ground is taken as a straight line between both elevations. If there is a hill or building in between, enter it as an obstacle.</string>
 </resources>

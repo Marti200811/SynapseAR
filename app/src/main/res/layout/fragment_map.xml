@@ -180,6 +180,22 @@
             android:backgroundTint="@android:color/transparent"
             android:layout_marginTop="8dp"
             android:visibility="gone"/>
+
+        <!-- Calculadora de enlace (zona de Fresnel). Visible cuando hay un objetivo. -->
+        <Button
+            android:id="@+id/btnLinkCalc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:text="@string/link_cta"
+            android:textSize="14sp"
+            android:textColor="@color/accent_amber"
+            android:backgroundTint="@android:color/transparent"
+            android:visibility="gone"/>
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

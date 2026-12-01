@@ -18,6 +18,7 @@ internal val DIALOGOS_DE_LA_APP = listOf(
     "com.example.ar.UpgradeDialog",
     "com.example.ar.antenna.AntennaPickerDialog",
     "com.example.ar.astro.SunMoonDialog",
+    "com.example.ar.link.LinkCalcDialog",
     "com.example.ar.satellite.SatellitePickerDialog",
     "com.example.ar.tdt.TdtPickerDialog",
     "com.example.ar.waypoint.WaypointDialog",
